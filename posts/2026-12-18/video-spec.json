@@ -1,0 +1,10 @@
+{"name_lines":["Steven","Spielberg"],"first_name":"Steven","initials":"SS","born":"18 DEC 1946","age":80,
+"facts":[
+{"kick":"WHERE IT STARTED","title":"Born in Cincinnati, Ohio","note":"He shot his first <em>home movies</em> as a kid."},
+{"kick":"THE BREAKOUT","title":"Jaws hit cinemas in 1975","note":"Often called the <em>first summer blockbuster</em>."},
+{"kick":"PHONE HOME","title":"E.T. arrived in 1982","note":"It became the <em>top-grossing film</em> of its time."},
+{"kick":"RECORD BREAKER","stat":"1993","lead":"Jurassic Park broke the box-office record of his own E.T."},
+{"kick":"OSCAR GLORY","stat":"3","count":true,"lead":"Academy Awards, including Best Director twice."},
+{"kick":"STUDIO BOSS","title":"Co-founded DreamWorks in 1994","note":"With <em>Jeffrey Katzenberg</em> and <em>David Geffen</em>."},
+{"kick":"TOP HONOUR","title":"Presidential Medal of Freedom","note":"Awarded to him in <em>2015</em>.","chip":"Sagittarius"}],
+"question":"Which Spielberg film is your all-time favourite?"}
